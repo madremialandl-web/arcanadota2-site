@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEDSEC — پشتیبانی</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6d9539ca3e2d51c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C83246',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#40000B',
+        'on-primary-container': '#FFDADA',
+        'secondary': '#7955B8',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#260058',
+        'on-secondary-container': '#EBDCFF',
+        'accent-cyan': '#22D3EE',
+        'on-accent-cyan': '#08090D',
+        'surface': '#08090D',
+        'on-surface': '#F4F4F7',
+        'surface-container-low': '#11131A',
+        'surface-container': '#161922',
+        'surface-container-high': '#1E222E',
+        'on-surface-variant': '#92939D',
+        'outline': '#2B2F3E',
+        'outline-variant': '#1C1F2B',
+        'arcana': '#ADE55C',
+        'on-arcana': '#08090D',
+        'immortal': '#E4AE39',
+        'on-immortal': '#08090D',
+        'mythical': '#8847FF',
+        'on-mythical': '#FFFFFF',
+        'genuine': '#5DBBA7',
+        'on-genuine': '#08090D',
+        'success': '#22C55E',
+        'on-success': '#08090D',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .glass-panel { background: rgba(255, 255, 255, 0.055); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .ambient-glow-red { background: radial-gradient(circle, rgba(200, 50, 70, 0.14) 0%, rgba(8, 9, 13, 0) 70%); }
+    .ambient-glow-purple { background: radial-gradient(circle, rgba(121, 85, 184, 0.14) 0%, rgba(8, 9, 13, 0) 70%); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col relative overflow-x-hidden">
+    <div class="pointer-events-none fixed -top-40 -right-40 w-96 h-96 ambient-glow-red z-0"></div>
+    <div class="pointer-events-none fixed bottom-0 -left-40 w-96 h-96 ambient-glow-purple z-0"></div>
+
+    <!-- نوار ناوبری شیشه‌ای شناور -->
+    <header class="sticky top-4 z-50 px-4 sm:px-6 lg:px-8">
+      <nav aria-label="ناوبری اصلی" class="max-w-7xl mx-auto rounded-md glass-panel border border-outline px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3 shrink-0">
+          <div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-display font-bold text-title-lg">D</div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-wider text-on-surface leading-none" dir="ltr">DEDSEC</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant hidden sm:inline">فراتر از میدان نبرد.</span>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="../homepage/Homepage.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">خانه</span></a>
+          <a href="../marketplace/Marketplace.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">فروشگاه</span></a>
+          <a href="../community/Community.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">انجمن</span></a>
+          <a href="../support/Support.html" class="font-label text-label-lg text-on-surface border-b-2 border-primary pb-0.5"><span data-design-text-token="label-lg">پشتیبانی</span></a>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="../marketplace/Marketplace.html" aria-label="جستجو در فروشگاه" class="w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-accent-cyan transition-colors duration-state-change">
+            <span class="material-symbols-outlined">search</span>
+          </a>
+          <a href="../marketplace/Marketplace.html" aria-label="علاقه‌مندی‌ها" class="w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined">favorite</span>
+          </a>
+          <a href="../marketplace/Marketplace.html" aria-label="سبد خرید" class="w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined">shopping_bag</span>
+          </a>
+          <button type="button" aria-label="پروفایل کلکسیونر" class="w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined">person</span>
+          </button>
+          <button type="button" onclick="document.getElementById(&#39;mobile-menu&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="منوی موبایل" class="md:hidden w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-2 rounded-md glass-panel border border-outline p-4 flex flex-col gap-3">
+        <a href="../homepage/Homepage.html" class="font-label text-label-lg text-on-surface-variant">خانه</a>
+        <a href="../marketplace/Marketplace.html" class="font-label text-label-lg text-on-surface-variant">فروشگاه</a>
+        <a href="../community/Community.html" class="font-label text-label-lg text-on-surface-variant">انجمن</a>
+        <a href="../support/Support.html" class="font-label text-label-lg text-on-surface">پشتیبانی</a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 relative z-10">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-accent-cyan">مرکز راهنما</span>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-surface mt-1">مرکز پشتیبانی</h1>
+        </div>
+        <div data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 self-start md:self-auto px-4 py-2 rounded-full glass-panel border border-outline">
+          <span class="w-2 h-2 rounded-full bg-success"></span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface" dir="ltr">DEDSEC SUPPORT SYSTEM</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <section class="rounded-md glass-panel border border-outline p-6 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">سوالات متداول</h2>
+            <div class="flex flex-col gap-3">
+              <details class="rounded bg-surface-container-low/80 border border-outline p-4" open>
+                <summary class="font-title text-body-lg text-on-surface cursor-pointer">آیا قیمت‌های نمایش‌داده‌شده در DEDSEC واقعی هستند؟</summary>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-2">
+                  خیر. تمامی قیمت‌ها در این نمونه اولیه صرفاً جهت نمایش هستند و هیچ پرداخت واقعی یا تراکنش استیم انجام نمی‌شود.
+                </p>
+              </details>
+              <details class="rounded bg-surface-container-low/80 border border-outline p-4">
+                <summary class="font-title text-body-lg text-on-surface cursor-pointer">دسته‌بندی کمیابی آیتم‌ها بر چه اساسی است؟</summary>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-2">
+                  تمامی آیتم‌ها دقیقاً مطابق با رده‌بندی رسمی دوتا ۲ شامل آرکانا، ایمورتال، میتیکال و اصیل (Genuine) دسته‌بندی شده‌اند.
+                </p>
+              </details>
+              <details class="rounded bg-surface-container-low/80 border border-outline p-4">
+                <summary class="font-title text-body-lg text-on-surface cursor-pointer">چگونه می‌توانم مستقیماً با پشتیبانی تماس بگیرم؟</summary>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-2">
+                  از دکمه میانبر تلگرام پشتیبانی استفاده کنید یا فرم درخواست پشتیبانی را در همین صفحه ارسال نمایید.
+                </p>
+              </details>
+            </div>
+          </section>
+
+          <section class="rounded-md glass-panel border border-outline p-6 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">اطلاعات تماس</h2>
+            <div class="flex flex-col gap-2">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">شناسه اپراتور: <span class="font-mono text-on-surface" dir="ltr">@DEDSECemo</span></p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">کانال رسمی: <span class="font-mono text-on-surface" dir="ltr">@DEDSEClulz</span></p>
+            </div>
+            <a href="https://t.me/DeezLoadApp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded glass-panel border border-outline text-on-surface font-label text-label-lg hover:border-accent-cyan hover:bg-accent-cyan/15 transition-colors duration-state-change">
+              <span class="material-symbols-outlined">send</span>
+              <span data-design-text-token="label-lg">پشتیبانی تلگرام</span>
+            </a>
+          </section>
+        </div>
+
+        <section class="lg:col-span-7 rounded-md glass-panel border border-outline p-6 sm:p-8">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-2">ارسال درخواست پشتیبانی</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mb-6">
+            پیام خود را به سیستم پشتیبانی DEDSEC ارسال کنید. ثبت درخواست در این نسخه نمایشی بلافاصله تایید می‌شود.
+          </p>
+
+          <form id="support-form" onsubmit="submitSupport(event)" class="flex flex-col gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">نام</span>
+                <input id="sup-name" type="text" required placeholder="نام یا شناسه شما" class="w-full px-4 py-3 rounded bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">ایمیل</span>
+                <input id="sup-email" type="email" required placeholder="you@domain.com" dir="ltr" class="w-full px-4 py-3 rounded bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan focus:outline-none">
+              </label>
+            </div>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">موضوع</span>
+              <input id="sup-subject" type="text" required placeholder="پیگیری آیتم، DMCA یا بازخورد فنی" class="w-full px-4 py-3 rounded bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">پیام</span>
+              <textarea id="sup-message" rows="5" required placeholder="جزئیات درخواست خود را بنویسید..." class="w-full px-4 py-3 rounded bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan focus:outline-none"></textarea>
+            </label>
+
+            <div class="flex items-center justify-end pt-2">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary/90 transition-colors duration-state-change">
+                <span class="material-symbols-outlined">send</span>
+                <span data-design-text-token="label-lg">ارسال درخواست پشتیبانی</span>
+              </button>
+            </div>
+          </form>
+
+          <div id="support-confirmation" class="hidden mt-6 p-5 rounded bg-surface-container-low border border-success/60 flex items-start gap-4">
+            <span class="material-symbols-outlined text-success">check_circle</span>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">درخواست ثبت شد (تاییدیه نمایشی)</h3>
+              <p id="support-confirm-text" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1"></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- فوتر -->
+    <footer class="border-t border-outline-variant bg-surface-container-low/70 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-wider text-on-surface" dir="ltr">DEDSEC</span>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant mt-1">فراتر از میدان نبرد. · تمامی قیمت‌ها صرفاً جهت نمایش نمونه هستند.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="../homepage/Homepage.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">خانه</a>
+          <a href="../marketplace/Marketplace.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">فروشگاه</a>
+          <a href="../community/Community.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">انجمن</a>
+          <a href="../support/Support.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">پشتیبانی</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function submitSupport(e) {
+      e.preventDefault();
+      const name = document.getElementById("sup-name").value.trim();
+      const subject = document.getElementById("sup-subject").value.trim();
+      const box = document.getElementById("support-confirmation");
+      document.getElementById("support-confirm-text").textContent =
+        `سپاسگزاریم، ${name}. تیکت نمایشی شما («${subject}») با موفقیت در سیستم پشتیبانی DEDSEC ثبت شد.`;
+      box.classList.remove("hidden");
+      document.getElementById("support-form").reset();
+    }
+  </script>
+
+
+</body></html>

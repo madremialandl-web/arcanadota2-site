@@ -1,0 +1,6 @@
+{
+  "name": "DEDSEC — فروشگاه آیتم‌های دوتا ۲",
+  "description": "فروشگاه آیتم‌های کلکسیونی دوتا ۲: آرکانا، ایمورتال، پیک‌ها و ست‌های هیرو",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

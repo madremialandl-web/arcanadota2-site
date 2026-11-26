@@ -1,0 +1,147 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #C83246;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #40000B;
+  --color-on-primary-container: #FFDADA;
+  --color-secondary: #7955B8;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #260058;
+  --color-on-secondary-container: #EBDCFF;
+  --color-accent-cyan: #22D3EE;
+  --color-on-accent-cyan: #08090D;
+  --color-surface: #08090D;
+  --color-on-surface: #F4F4F7;
+  --color-surface-container-low: #11131A;
+  --color-surface-container: #161922;
+  --color-surface-container-high: #1E222E;
+  --color-on-surface-variant: #92939D;
+  --color-outline: #2B2F3E;
+  --color-outline-variant: #1C1F2B;
+  --color-arcana: #ADE55C;
+  --color-on-arcana: #08090D;
+  --color-immortal: #E4AE39;
+  --color-on-immortal: #08090D;
+  --color-mythical: #8847FF;
+  --color-on-mythical: #FFFFFF;
+  --color-genuine: #5DBBA7;
+  --color-on-genuine: #08090D;
+  --color-success: #22C55E;
+  --color-on-success: #08090D;
+  --color-error: #EF4444;
+  --color-on-error: #1C1C1C;
+
+  --font-display: "Vazirmatn", sans-serif;
+  --font-headline: "Vazirmatn", sans-serif;
+  --font-title: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+  --font-label: "Vazirmatn", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --text-display-lg: 3.25rem;
+  --text-display-lg--line-height: 4rem;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.625rem;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-display-md: 2.375rem;
+  --text-display-md--line-height: 3rem;
+  --text-display-md--font-weight: 700;
+
+  --text-display-md-mobile: 1.75rem;
+  --text-display-md-mobile--line-height: 2.375rem;
+  --text-display-md-mobile--font-weight: 700;
+
+  --text-headline-lg: 1.75rem;
+  --text-headline-lg--line-height: 2.25rem;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 1.375rem;
+  --text-headline-md--line-height: 1.875rem;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.625rem;
+  --text-title-lg--font-weight: 600;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.625rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1.125rem;
+  --text-label-md--font-weight: 600;
+
+  --text-mono-md: 0.875rem;
+  --text-mono-md--line-height: 1.25rem;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--font-weight: 500;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 250ms;
+  --transition-duration-surface-exit: 150ms;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.055);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.ambient-glow-red {
+  background: radial-gradient(circle, rgba(200, 50, 70, 0.16) 0%, rgba(8, 9, 13, 0) 70%);
+}
+
+.ambient-glow-purple {
+  background: radial-gradient(circle, rgba(121, 85, 184, 0.16) 0%, rgba(8, 9, 13, 0) 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

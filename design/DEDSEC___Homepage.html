@@ -1,0 +1,484 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEDSEC — فروشگاه آیتم‌های دوتا ۲</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6d9539ca3e2d51c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C83246',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#40000B',
+        'on-primary-container': '#FFDADA',
+        'secondary': '#7955B8',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#260058',
+        'on-secondary-container': '#EBDCFF',
+        'accent-cyan': '#22D3EE',
+        'on-accent-cyan': '#08090D',
+        'surface': '#08090D',
+        'on-surface': '#F4F4F7',
+        'surface-container-low': '#11131A',
+        'surface-container': '#161922',
+        'surface-container-high': '#1E222E',
+        'on-surface-variant': '#92939D',
+        'outline': '#2B2F3E',
+        'outline-variant': '#1C1F2B',
+        'arcana': '#ADE55C',
+        'on-arcana': '#08090D',
+        'immortal': '#E4AE39',
+        'on-immortal': '#08090D',
+        'mythical': '#8847FF',
+        'on-mythical': '#FFFFFF',
+        'genuine': '#5DBBA7',
+        'on-genuine': '#08090D',
+        'success': '#22C55E',
+        'on-success': '#08090D',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .glass-panel { background: rgba(255, 255, 255, 0.055); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .ambient-glow-red { background: radial-gradient(circle, rgba(200, 50, 70, 0.18) 0%, rgba(8, 9, 13, 0) 70%); }
+    .ambient-glow-purple { background: radial-gradient(circle, rgba(121, 85, 184, 0.18) 0%, rgba(8, 9, 13, 0) 70%); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col relative overflow-x-hidden">
+    <div class="pointer-events-none fixed -top-40 -right-40 w-96 h-96 ambient-glow-red z-0"></div>
+    <div class="pointer-events-none fixed top-1/3 -left-40 w-96 h-96 ambient-glow-purple z-0"></div>
+
+    <!-- نوار ناوبری شیشه‌ای شناور -->
+    <header class="sticky top-4 z-50 px-4 sm:px-6 lg:px-8">
+      <nav aria-label="ناوبری اصلی" class="max-w-7xl mx-auto rounded-md glass-panel border border-outline px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3 shrink-0 group">
+          <div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-display font-bold text-title-lg">D</div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-wider text-on-surface leading-none" dir="ltr">DEDSEC</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant hidden sm:inline">فراتر از میدان نبرد.</span>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="../homepage/Homepage.html" class="font-label text-label-lg text-on-surface border-b-2 border-primary pb-0.5"><span data-design-text-token="label-lg">خانه</span></a>
+          <a href="../marketplace/Marketplace.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">فروشگاه</span></a>
+          <a href="../community/Community.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">انجمن</span></a>
+          <a href="../support/Support.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">پشتیبانی</span></a>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button type="button" onclick="openQuickSearch()" aria-label="جستجو در فروشگاه" class="w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-accent-cyan hover:border-accent-cyan/60 transition-colors duration-state-change">
+            <span class="material-symbols-outlined">search</span>
+          </button>
+          <button type="button" onclick="openDrawer(&#39;wishlist&#39;)" aria-label="علاقه‌مندی‌ها" class="relative w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/60 transition-colors duration-state-change">
+            <span class="material-symbols-outlined">favorite</span>
+            <span id="nav-wishlist-count" class="hidden absolute -top-1 -left-1 min-w-5 h-5 px-1 rounded-full bg-primary text-on-primary font-mono text-mono-sm tabular-nums flex items-center justify-center">0</span>
+          </button>
+          <button type="button" onclick="openDrawer(&#39;bag&#39;)" aria-label="سبد خرید" class="relative w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:border-secondary/60 transition-colors duration-state-change">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span id="nav-bag-count" class="hidden absolute -top-1 -left-1 min-w-5 h-5 px-1 rounded-full bg-secondary text-on-secondary font-mono text-mono-sm tabular-nums flex items-center justify-center">0</span>
+          </button>
+          <button type="button" onclick="openDrawer(&#39;profile&#39;)" aria-label="پروفایل کلکسیونر" class="w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined">person</span>
+          </button>
+          <button type="button" onclick="toggleMobileMenu()" aria-label="منوی موبایل" class="md:hidden w-10 h-10 rounded-full glass-panel border border-outline flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-2 rounded-md glass-panel border border-outline p-4 flex flex-col gap-3">
+        <a href="../homepage/Homepage.html" class="font-label text-label-lg text-on-surface">خانه</a>
+        <a href="../marketplace/Marketplace.html" class="font-label text-label-lg text-on-surface-variant">فروشگاه</a>
+        <a href="../community/Community.html" class="font-label text-label-lg text-on-surface-variant">انجمن</a>
+        <a href="../support/Support.html" class="font-label text-label-lg text-on-surface-variant">پشتیبانی</a>
+      </div>
+    </header>
+
+    <main class="flex-1 relative z-10">
+      <!-- بخش هیرو -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16">
+        <div class="relative rounded-lg overflow-hidden border border-outline bg-surface-container-low min-h-[480px] lg:min-h-[540px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCljEQ0IkqmbkU7OnZKHL9Pt8JdlncMgfDXKAMaipuWpp4vaE0YpvP-J94zmvYgP4P32Wu1yw-plgv5GnsfIkT5pOFvZLj63Gmilm23YrrX2HGGme7QvKQUzHm5d8k1_alu_y7eoPi1plrx-DMj12zRjmrchUqVeWoPFoVGGm7MR3iwTVelvMR3myLEiQWJzqhZasDNpPp7BePiW04Y8ZWFtrX5oR2CNXapYaUoxDCVqpdXtZQdMFxA-w" alt="جنگجوی سایه الهام‌گرفته از دوتا ۲ در میدان نبرد" class="absolute inset-0 w-full h-full object-cover opacity-75" data-stitch-original-src="fecced63e6a8e3b6===../../images/hero_dota_arena.jpg">
+          <div class="absolute inset-0 bg-gradient-to-l from-surface via-surface/85 to-surface/20"></div>
+          <div class="relative z-10 max-w-2xl p-8 sm:p-12 lg:p-16 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full glass-panel border border-outline">
+              <span class="w-2 h-2 rounded-full bg-accent-cyan"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-accent-cyan">خزانه رسمی آیتم‌های دوتا ۲ · نسخه نمایشی</span>
+            </div>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+              کلکسیون شما. میراث شما.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl">
+              آیتم‌های افسانه‌ای دنیای دوتا ۲ را کشف کنید. مجموعه‌ای منتخب از آرکاناها، سلاح‌های ایمورتال و قطعات اصیل هیروها در فضایی مینیمال و مدرن.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../marketplace/Marketplace.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary/90 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">ورود به فروشگاه</span>
+                <span class="material-symbols-outlined">arrow_back</span>
+              </a>
+              <a href="#collections" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded glass-panel border border-outline text-on-surface font-label text-label-lg hover:border-secondary hover:bg-secondary/20 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">مشاهده مجموعه‌ها</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- مجموعه‌های منتخب -->
+      <section id="collections" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex items-end justify-between gap-4 mb-8">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-accent-cyan">رده‌های برگزیده</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">مجموعه‌های منتخب</h2>
+          </div>
+          <a href="../marketplace/Marketplace.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface flex items-center gap-1 shrink-0 whitespace-nowrap">
+            <span data-design-text-token="label-lg">همه دسته‌ها</span>
+            <span class="material-symbols-outlined">chevron_left</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <a href="../marketplace/Marketplace.html" onclick="setCategoryFilter(&#39;Arcana&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md glass-panel border border-outline p-6 flex flex-col justify-between gap-6 hover:border-arcana/70 hover:bg-white/[0.08] transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-sm bg-arcana text-on-arcana font-label text-label-md">آرکانا</span>
+              <span class="material-symbols-outlined text-on-surface-variant">auto_awesome</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">مجموعه آرکانا</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">آیتم‌های تحول‌آفرین هیرو با افکت‌ها و انیمیشن‌های اختصاصی.</p>
+            </div>
+          </a>
+
+          <a href="../marketplace/Marketplace.html" onclick="setCategoryFilter(&#39;Immortal Items&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md glass-panel border border-outline p-6 flex flex-col justify-between gap-6 hover:border-immortal/70 hover:bg-white/[0.08] transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-sm bg-immortal text-on-immortal font-label text-label-md">ایمورتال</span>
+              <span class="material-symbols-outlined text-on-surface-variant">swords</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">گنجینه‌های ایمورتال</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">سلاح‌های نمادین اینترنشنال با تغییر جلوه مهارت‌ها.</p>
+            </div>
+          </a>
+
+          <a href="../marketplace/Marketplace.html" onclick="setCategoryFilter(&#39;Couriers&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md glass-panel border border-outline p-6 flex flex-col justify-between gap-6 hover:border-genuine/70 hover:bg-white/[0.08] transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-sm bg-genuine text-on-genuine font-label text-label-md">اصیل (Genuine)</span>
+              <span class="material-symbols-outlined text-on-surface-variant">raven</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">پیک‌ها (Couriers)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">همراهان کمیاب و پیک‌های ویژه بتل‌پس دوتا ۲.</p>
+            </div>
+          </a>
+
+          <a href="../marketplace/Marketplace.html" onclick="setCategoryFilter(&#39;Hero Sets&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md glass-panel border border-outline p-6 flex flex-col justify-between gap-6 hover:border-mythical/70 hover:bg-white/[0.08] transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-sm bg-mythical text-on-mythical font-label text-label-md">میتیکال</span>
+              <span class="material-symbols-outlined text-on-surface-variant">shield</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">ست‌های کامل هیرو</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">زره‌های هماهنگ و قطعات مجزای تجهیزات هر هیرو.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- آیتم‌های پرطرفدار -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex items-end justify-between gap-4 mb-8">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary-container">بیشترین تقاضا</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">آیتم‌های پرطرفدار</h2>
+          </div>
+          <a href="../marketplace/Marketplace.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface flex items-center gap-1 shrink-0 whitespace-nowrap">
+            <span data-design-text-token="label-lg">مشاهده همه</span>
+            <span class="material-symbols-outlined">chevron_left</span>
+          </a>
+        </div>
+        <div id="trending-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- بنر تبلیغاتی -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="rounded-lg glass-panel border border-outline p-8 sm:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8 relative overflow-hidden">
+          <div class="pointer-events-none absolute -left-24 -top-24 w-72 h-72 ambient-glow-purple"></div>
+          <div class="relative z-10 max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-accent-cyan">انتخاب ویژه DEDSEC</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-surface mt-2 text-balance">
+              آیتم‌هایی را کشف کنید که اسطوره‌ها را می‌سازند.
+            </h2>
+          </div>
+          <a href="../marketplace/Marketplace.html" class="relative z-10 shrink-0 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary/90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">مشاهده کاتالوگ</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- تازه‌واردها -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-20">
+        <div class="flex items-end justify-between gap-4 mb-8">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-secondary-container">تازه اضافه‌شده</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">جدیدترین آیتم‌ها</h2>
+          </div>
+        </div>
+        <div id="arrivals-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
+      </section>
+    </main>
+
+    <!-- فوتر -->
+    <footer class="border-t border-outline-variant bg-surface-container-low/70 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-wider text-on-surface" dir="ltr">DEDSEC</span>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant mt-1">فراتر از میدان نبرد. · تمامی قیمت‌ها صرفاً جهت نمایش نمونه هستند.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="../homepage/Homepage.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">خانه</a>
+          <a href="../marketplace/Marketplace.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">فروشگاه</a>
+          <a href="../community/Community.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">انجمن</a>
+          <a href="../support/Support.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">پشتیبانی</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="shared-dialog" class="rounded-md bg-surface-container-low/95 backdrop-blur-xl border border-outline text-on-surface p-6 max-w-lg w-full backdrop:bg-surface/80 backdrop:backdrop-blur-sm">
+    <div id="shared-dialog-content"></div>
+  </dialog>
+
+  <script data-stitch-original-script="be8eab51391b6fb0===../../images/manifold_paradox.jpg|||ecbea29fad4c8c47===../../images/bladeform_legacy.jpg|||50f87407499df9ac===../../images/feast_of_abscession.jpg|||b07d98a0fb297890===../../images/dragonclaw_hook.jpg|||64c605cdf8fc1d8a===../../images/wyvern_hatchling.jpg|||c64cfce03d00e8d7===../../images/dark_artistry_cape.jpg|||2a0d07bd79cd1809===../../images/mace_of_aeons.jpg|||fecced63e6a8e3b6===../../images/hero_dota_arena.jpg">
+    const PRODUCTS = [
+      { id: "manifold-paradox", name: "Manifold Paradox", hero: "Phantom Assassin", category: "Arcana", categoryFa: "آرکانا", rarity: "Arcana", rarityFa: "آرکانا", slot: "سلاح", price: 34.90, image: "https://lh3.googleusercontent.com/aida/ALJJyrD1qhcPiTK_BEvAc7H-pGO5wSYQswBSdMxbs0bcS5OWwA_psb3x0w4Z_nFt4BUT_SVVDmM4dzeE8rdqC32oE9mRiFm30BzOXc_Piq-BII6aobcVtbnI1d-rex_KXLdeJMSc035FTC81bq8NYy3Zck_Pjk7as21sKlSGegmlsvw3A7e_LVDWi8FEHSABTzKmdgv3GqJb3aVD6Nlo2HQm3P9uMMlbp0ijkNZJrcRZm5WHgot3Q8i67NWTCg", badgeClass: "bg-arcana text-on-arcana" },
+      { id: "bladeform-legacy", name: "Bladeform Legacy", hero: "Juggernaut", category: "Arcana", categoryFa: "آرکانا", rarity: "Arcana", rarityFa: "آرکانا", slot: "سر", price: 34.90, image: "https://lh3.googleusercontent.com/aida/ALJJyrBxX5KeHd3P66zIQgEH38QyK6XNFO1m4yLFAS9ULrdKRGv2EgNpEabEsz0k5YGXWvkVupPyEKpEbJX4UETulCC6INbp_yFUYOnwdV-pH294suO-A-s6Rtqx3ML6v-SSRvsIglCW0ZrIB8dJsr0CxD-EaCWpBlK6_G6S8ULpDLdJYEyqRAqcfmMIZdIaxe40GnTYrsAMXAy4RQa5lVQd1wZjQBpml6hcWRc5FtRMLta2Qet5DcvUm2a-4_M", badgeClass: "bg-arcana text-on-arcana" },
+      { id: "feast-of-abscession", name: "Feast of Abscession", hero: "Pudge", category: "Arcana", categoryFa: "آرکانا", rarity: "Arcana", rarityFa: "آرکانا", slot: "پشت", price: 34.90, image: "https://lh3.googleusercontent.com/aida/ALJJyrC3Wu-6WpY_lHXY7v6MCubpc0PB6L_Yin6mOniKQ06p05aE3j4prYjh4MvGHza5dnO7j4vy7lZpUy0-clGFUtTrZPGpqzGfje-yoLdAh0khC_NvAwSjFxWIzHvancef4GRYa4w8pd9REXUyyMtM7yVRZ1k7iLb6ITBPJRcFRenK6KRXknrqqPsUJ6V8SrvjmOAyXCtwyk0ti7AnlgQWPVG-K64Qj8_mfGLb496KfDUB3MNzFJf_4os5eAYu2w", badgeClass: "bg-arcana text-on-arcana" },
+      { id: "dragonclaw-hook", name: "Dragonclaw Hook", hero: "Pudge", category: "Immortal Items", categoryFa: "آیتم‌های ایمورتال", rarity: "Immortal", rarityFa: "ایمورتال", slot: "سلاح", price: 185.00, image: "https://lh3.googleusercontent.com/aida/ALJJyrB4IuBKGObpgZ6R_HZKkXXb9UxL7RUgCQ5-lM2StDN0k7QSi9iIZWgKN5G4LReLAaPGMfxnKGGzngbC0xgNIZsg-u2aiTrqE3U536xONKhP997lXufMCdrPdeqA0MzDDK_FyfntlLz_IHxq6VUthgMey6QKHI5uoX7jUp7fXiCpXNMrhw6ZUKmhXRSi07e1y0m2-xaGIoPMUOFp3xMwI1ISWWaROc3vltD0mU17Ukfx741XyBnR50WV", badgeClass: "bg-immortal text-on-immortal" },
+      { id: "wyvern-hatchling", name: "Genuine Wyvern Hatchling", hero: "پیک (Courier)", category: "Couriers", categoryFa: "پیک‌ها", rarity: "Genuine", rarityFa: "اصیل", slot: "پیک", price: 12.40, image: "https://lh3.googleusercontent.com/aida/ALJJyrA7E18QaSp22UUfclYTvTfAgYr-ugjxgX-tYcSO3dVgxs3QiwpYzLSA08TTEYK6DACOyEPc7c8WMIqQtASOxkiMP3EJ22el9m72znYvlh1xl3OQLqTDom1CDK5ecpl4014uLgVAz6gXJ3Gsv1P-9frmYgF1jRuu1ppVuROx2ICjPvVvYo2DHNxkJIFtESZx6PYr_65vOEmXNGVSoUlfe8MK5dOYT9kk_WAb291vHeOV3tDIFaLZZ8u47Gw", badgeClass: "bg-genuine text-on-genuine" },
+      { id: "dark-artistry-cape", name: "Dark Artistry Cape", hero: "Invoker", category: "Individual Set Pieces", categoryFa: "قطعات مجزا", rarity: "Immortal", rarityFa: "ایمورتال", slot: "پشت", price: 98.00, image: "https://lh3.googleusercontent.com/aida/ALJJyrCMnu26HuUNwfRiW2c8krOGCJfb_vt5fDAjLFd_xrjuQHAMDlNfazzFgwRX7IF_pcwKFlNb2YC7L8yzrstsmRdt8AlyplBD7RxNYeXZ7t5e_wVxSX8nchQi6PRfYasdZ5WrnbTZjr8wN0iQbY7zujTv15W2mwWjkfXEkNWZOl5AYaaoAgDuL6t63loH2bWoEBfeNw5d_C2Aekjr2jrTczej2eKifCBT_CJJdBRJ-RSUya-MA04xP2LhPBbv", badgeClass: "bg-immortal text-on-immortal" },
+      { id: "mace-of-aeons", name: "Mace of Aeons", hero: "Faceless Void", category: "Immortal Items", categoryFa: "آیتم‌های ایمورتال", rarity: "Immortal", rarityFa: "ایمورتال", slot: "سلاح", price: 210.00, image: "https://lh3.googleusercontent.com/aida/ALJJyrDZcrKYulWrjaPIH_IfpuyP4Wqm16UoHNdzDHF5y94HkasKVMSa8fbhijIe_ZmdkrwdF06ej7wSAOL-loSPubvcAI-SkrsAIuskd4vzAZJ0PtDyxc5X6VxZoGvNI_MKKY9kBAEDtDOKjjk7eXtgdMtqAI3S6gBRxn8wlu5ne8m8OWWff_waxMiwSegGOthf2tzP7_s7Uz12JkTW6Va5L2Pi05-G7w4tHzMUIxqN6V3V9k7SFraRMw", badgeClass: "bg-immortal text-on-immortal" },
+      { id: "golden-basher", name: "Golden Basher of Mage Skulls", hero: "Anti-Mage", category: "Individual Set Pieces", categoryFa: "قطعات مجزا", rarity: "Immortal", rarityFa: "ایمورتال", slot: "سلاح دوم", price: 42.50, image: "https://lh3.googleusercontent.com/aida/ALJJyrCljEQ0IkqmbkU7OnZKHL9Pt8JdlncMgfDXKAMaipuWpp4vaE0YpvP-J94zmvYgP4P32Wu1yw-plgv5GnsfIkT5pOFvZLj63Gmilm23YrrX2HGGme7QvKQUzHm5d8k1_alu_y7eoPi1plrx-DMj12zRjmrchUqVeWoPFoVGGm7MR3iwTVelvMR3myLEiQWJzqhZasDNpPp7BePiW04Y8ZWFtrX5oR2CNXapYaUoxDCVqpdXtZQdMFxA-w", badgeClass: "bg-immortal text-on-immortal" }
+    ];
+
+    function safeGet(key, fallback) {
+      try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch { return fallback; }
+    }
+    function safeSet(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+
+    let wishlist = safeGet("dedsec_wishlist", ["manifold-paradox"]);
+    let bag = safeGet("dedsec_bag", []);
+
+    function updateNavBadges() {
+      const wEl = document.getElementById("nav-wishlist-count");
+      const bEl = document.getElementById("nav-bag-count");
+      if (wishlist.length > 0) { wEl.textContent = wishlist.length; wEl.classList.remove("hidden"); } else { wEl.classList.add("hidden"); }
+      if (bag.length > 0) { bEl.textContent = bag.length; bEl.classList.remove("hidden"); } else { bEl.classList.add("hidden"); }
+    }
+
+    function toggleWishlist(id) {
+      if (wishlist.includes(id)) { wishlist = wishlist.filter(x => x !== id); } else { wishlist.push(id); }
+      safeSet("dedsec_wishlist", wishlist);
+      updateNavBadges();
+      renderGrids();
+    }
+
+    function openProduct(id) {
+      safeSet("dedsec_selected_product", id);
+      window.location.href = "../product-details/ProductDetails.html";
+    }
+
+    function setCategoryFilter(cat) {
+      safeSet("dedsec_filter_category", cat);
+    }
+
+    function createCard(item) {
+      const isSaved = wishlist.includes(item.id);
+      return `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md glass-panel border border-outline overflow-hidden flex flex-col justify-between transition-transform duration-state-change hover:-translate-y-0.5 hover:border-secondary/60">
+          <div>
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden cursor-pointer" onclick="openProduct('${item.id}')">
+              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover" />
+              <button type="button" onclick="event.stopPropagation(); toggleWishlist('${item.id}')" aria-label="افزودن ${item.name} به علاقه‌مندی‌ها" class="absolute top-3 left-3 w-9 h-9 rounded-full bg-surface/80 backdrop-blur-md border border-outline flex items-center justify-center ${isSaved ? 'text-primary border-primary/60' : 'text-on-surface-variant hover:text-primary'} transition-colors duration-state-change">
+                <span class="material-symbols-outlined" style="${isSaved ? "font-variation-settings: 'FILL' 1;" : ""}">favorite</span>
+              </button>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-sm ${item.badgeClass} font-label text-label-md">${item.rarityFa}</span>
+            </div>
+            <div class="p-4 flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">${item.hero} · ${item.categoryFa}</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface cursor-pointer hover:text-accent-cyan transition-colors duration-state-change" dir="ltr" onclick="openProduct('${item.id}')">${item.name}</h3>
+            </div>
+          </div>
+          <footer class="px-4 pb-4 pt-3 flex items-center justify-between gap-3 border-t border-outline-variant">
+            <div class="flex flex-col">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums" dir="ltr">$${item.price.toFixed(2)}</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">قیمت نمایشی</span>
+            </div>
+            <button type="button" onclick="openProduct('${item.id}')" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary/90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">مشاهده جزئیات</span>
+            </button>
+          </footer>
+        </article>
+      `;
+    }
+
+    function renderGrids() {
+      document.getElementById("trending-grid").innerHTML = PRODUCTS.slice(0, 4).map(createCard).join("");
+      document.getElementById("arrivals-grid").innerHTML = PRODUCTS.slice(4, 8).map(createCard).join("");
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    }
+
+    function openQuickSearch() {
+      const dlg = document.getElementById("shared-dialog");
+      document.getElementById("shared-dialog-content").innerHTML = `
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="font-title text-title-lg">جستجو در خزانه DEDSEC</h3>
+          <button type="button" onclick="document.getElementById('shared-dialog').close()" class="text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <form onsubmit="event.preventDefault(); safeSet('dedsec_search_query', document.getElementById('quick-q').value); window.location.href='../marketplace/Marketplace.html';">
+          <input id="quick-q" type="search" placeholder="جستجوی Manifold Paradox، Pudge، آرکانا..." class="w-full px-4 py-3 rounded bg-surface border border-outline text-on-surface font-body text-body-md focus:border-accent-cyan focus:outline-none mb-4" autofocus />
+          <div class="flex justify-end gap-3">
+            <button type="button" onclick="document.getElementById('shared-dialog').close()" class="px-4 py-2 rounded border border-outline text-on-surface-variant font-label text-label-md">انصراف</button>
+            <button type="submit" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-md">جستجو در فروشگاه</button>
+          </div>
+        </form>
+      `;
+      dlg.showModal();
+    }
+
+    function openDrawer(type) {
+      const dlg = document.getElementById("shared-dialog");
+      const content = document.getElementById("shared-dialog-content");
+      if (type === "wishlist") {
+        const items = PRODUCTS.filter(p => wishlist.includes(p.id));
+        content.innerHTML = `
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-title text-title-lg">علاقه‌مندی‌ها (${items.length})</h3>
+            <button type="button" onclick="document.getElementById('shared-dialog').close()" class="text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined">close</span></button>
+          </div>
+          ${items.length ? `<div class="flex flex-col gap-3 max-h-80 overflow-y-auto mb-4">${items.map(i => `
+            <div class="flex items-center justify-between gap-3 p-3 rounded bg-surface border border-outline">
+              <div class="flex items-center gap-3 cursor-pointer" onclick="openProduct('${i.id}')">
+                <img src="${i.image}" alt="${i.name}" class="w-12 h-12 rounded object-cover" />
+                <div>
+                  <p class="font-title text-body-md text-on-surface" dir="ltr">${i.name}</p>
+                  <p class="font-mono text-mono-sm text-on-surface-variant" dir="ltr">$${i.price.toFixed(2)} DEMO</p>
+                </div>
+              </div>
+              <button type="button" onclick="toggleWishlist('${i.id}'); openDrawer('wishlist');" class="text-primary hover:text-error"><span class="material-symbols-outlined">delete</span></button>
+            </div>`).join("")}</div>` : `<p class="text-body-md text-on-surface-variant mb-4">لیست علاقه‌مندی‌های شما خالی است.</p>`}
+          <div class="flex justify-end"><a href="../marketplace/Marketplace.html" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md">مشاهده فروشگاه</a></div>
+        `;
+      } else if (type === "bag") {
+        const items = PRODUCTS.filter(p => bag.includes(p.id));
+        content.innerHTML = `
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-title text-title-lg">سبد خرید (${items.length})</h3>
+            <button type="button" onclick="document.getElementById('shared-dialog').close()" class="text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined">close</span></button>
+          </div>
+          ${items.length ? `<div class="flex flex-col gap-3 max-h-80 overflow-y-auto mb-4">${items.map(i => `
+            <div class="flex items-center justify-between gap-3 p-3 rounded bg-surface border border-outline">
+              <div class="flex items-center gap-3">
+                <img src="${i.image}" alt="${i.name}" class="w-12 h-12 rounded object-cover" />
+                <div>
+                  <p class="font-title text-body-md text-on-surface" dir="ltr">${i.name}</p>
+                  <p class="font-mono text-mono-sm text-on-surface-variant" dir="ltr">$${i.price.toFixed(2)} DEMO</p>
+                </div>
+              </div>
+            </div>`).join("")}</div>` : `<p class="text-body-md text-on-surface-variant mb-4">سبد خرید شما خالی است.</p>`}
+          <div class="flex justify-end"><button type="button" onclick="document.getElementById('shared-dialog').close()" class="px-4 py-2 rounded border border-outline text-on-surface font-label text-label-md">بستن</button></div>
+        `;
+      } else {
+        content.innerHTML = `
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-title text-title-lg">پروفایل کلکسیونر</h3>
+            <button type="button" onclick="document.getElementById('shared-dialog').close()" class="text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined">close</span></button>
+          </div>
+          <div class="p-4 rounded bg-surface border border-outline mb-4">
+            <p class="font-title text-title-lg text-on-surface" dir="ltr">DEDSEC_VAULT_01</p>
+            <p class="font-label text-label-md text-accent-cyan mt-1">نشست نمایشی کلکسیونر</p>
+            <p class="font-body text-body-md text-on-surface-variant mt-2">آیتم‌های ذخیره‌شده: ${wishlist.length} · سبد خرید نمایشی: ${bag.length}</p>
+          </div>
+          <div class="flex justify-end"><button type="button" onclick="document.getElementById('shared-dialog').close()" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md">تایید</button></div>
+        `;
+      }
+      dlg.showModal();
+    }
+
+    updateNavBadges();
+    renderGrids();
+  </script>
+
+
+</body></html>
